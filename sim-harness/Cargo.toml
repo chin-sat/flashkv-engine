@@ -1,0 +1,9 @@
+[package]
+name = "sim-harness"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+core-engine = { path = "../core-engine" }
+rand = "0.8"
+rand_chacha = "0.3"
